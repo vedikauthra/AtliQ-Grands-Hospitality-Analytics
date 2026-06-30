@@ -1,5 +1,7 @@
 # AtliQ Grands Hospitality Revenue Analytics Dashboard
 
+An interactive **Power BI dashboard** built to analyze hospitality business performance using real-world hotel booking data. The dashboard combines data modeling, DAX measures, Power Query transformations, and interactive visualizations to present key business metrics, trends, and actionable insights through a user-friendly interface.
+
 ## Project Overview
 This project presents an interactive Power BI dashboard developed for AtliQ Grands, a chain of luxury hotels across India. The dashboard analyzes historical hotel booking data to monitor revenue performance, occupancy trends, ADR, RevPAR, realization, and cancellation metrics. It enables stakeholders to identify business trends, compare hotel performance, and make data-driven decisions through interactive visualizations and KPI tracking.
 
@@ -39,11 +41,11 @@ The project is based on the AtliQ Grands Hospitality dataset provided as part of
 
 ### Dataset Files
 
--fact_bookings
--fact_aggregated_bookings
--dim_hotels
--dim_rooms
--dim_date
+- **fact_bookings.csv** — [View](Dataset/fact_bookings.csv)
+- **fact_aggregated_bookings.csv** — [View](Dataset/fact_aggregated_bookings.csv)
+- **dim_hotels.csv** — [View](Dataset/dim_hotels.csv)
+- **dim_rooms.csv** — [View](Dataset/dim_rooms.csv)
+- **dim_date.csv** — [View](Dataset/dim_date.csv)
 
 ## Dashboard Features
 - Interactive KPI cards
@@ -134,9 +136,8 @@ This project is licensed under the [MIT License](LICENSE).
 ## Author
 Vedika Uthra
 
-B.Tech Computer Science Engineering
+**B.Tech Computer Science Engineering**<br>
 Jaypee Institute of Information Technology, Noida
-
 
 
 
